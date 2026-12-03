@@ -2308,6 +2308,24 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "bSH6KD5sDLU",
+   "post_id": 1,
+   "hook": "توقّف! أنت تخسر دون أن تدري",
+   "template": "emerald",
+   "date": "2026-12-03",
+   "source": "auto",
+   "commented": "2026-12-03"
+  },
+  {
+   "video_id": "FsDFDQsoaeY",
+   "post_id": 29,
+   "hook": "Your accountant will love this",
+   "template": "royal",
+   "date": "2026-12-03",
+   "source": "auto",
+   "commented": "2026-12-03"
   }
  ],
  "posts": {
