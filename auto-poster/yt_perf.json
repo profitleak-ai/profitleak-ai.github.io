@@ -2378,6 +2378,33 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "1llv0ZXNnLI",
+   "post_id": 2,
+   "hook": "في كل عملية بيع… دولار يضيع",
+   "template": "royal",
+   "date": "2026-12-05",
+   "source": "auto",
+   "commented": "2026-12-05"
+  },
+  {
+   "video_id": "TryTqrcoztE",
+   "post_id": 21,
+   "hook": "Stop! Your best-seller may be losing money",
+   "template": "emerald",
+   "date": "2026-12-05",
+   "source": "auto",
+   "commented": "2026-12-05"
+  },
+  {
+   "video_id": "JGzCVXZBV6M",
+   "post_id": 6,
+   "hook": "خمس تكاليف تسرقك بصمت",
+   "template": "midnight",
+   "date": "2026-12-05",
+   "source": "auto",
+   "commented": "2026-12-05"
   }
  ],
  "posts": {
