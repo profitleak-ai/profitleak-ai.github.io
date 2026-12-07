@@ -2462,6 +2462,33 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "I8Gt350plnE",
+   "post_id": 1,
+   "hook": "توقّف! أنت تخسر دون أن تدري",
+   "template": "sunset",
+   "date": "2026-12-07",
+   "source": "auto",
+   "commented": "2026-12-07"
+  },
+  {
+   "video_id": "fKns6odk0U0",
+   "post_id": 22,
+   "hook": "$29 in… how much actually stays?",
+   "template": "sunset",
+   "date": "2026-12-07",
+   "source": "auto",
+   "commented": "2026-12-07"
+  },
+  {
+   "video_id": "GTnXnf2qpLQ",
+   "post_id": 16,
+   "hook": "الدفع عند الاستلام يخفي فخًّا",
+   "template": "sunset",
+   "date": "2026-12-07",
+   "source": "auto",
+   "commented": "2026-12-07"
   }
  ],
  "posts": {
