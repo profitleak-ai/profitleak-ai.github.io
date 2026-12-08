@@ -581,11 +581,11 @@
    "date": "2026-10-22",
    "source": "auto",
    "commented": "2026-10-22",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.43,
-   "score": 1.86
+   "vpd": 0.57,
+   "score": 2.0
   },
   {
    "video_id": "lKKVgNQWw1A",
@@ -2265,7 +2265,7 @@
    "likes": 0,
    "comments": 1,
    "vpd": 0.14,
-   "score": 1.59
+   "score": 1.57
   },
   {
    "video_id": "RdhvmCkaE00",
@@ -2292,8 +2292,8 @@
    "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.16,
-   "score": 1.72
+   "vpd": 0.14,
+   "score": 1.57
   },
   {
    "video_id": "AGxFQIkBifY",
@@ -2470,7 +2470,12 @@
    "template": "sunset",
    "date": "2026-12-07",
    "source": "auto",
-   "commented": "2026-12-07"
+   "commented": "2026-12-07",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "fKns6odk0U0",
@@ -2479,7 +2484,12 @@
    "template": "sunset",
    "date": "2026-12-07",
    "source": "auto",
-   "commented": "2026-12-07"
+   "commented": "2026-12-07",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "GTnXnf2qpLQ",
@@ -2488,12 +2498,17 @@
    "template": "sunset",
    "date": "2026-12-07",
    "source": "auto",
-   "commented": "2026-12-07"
+   "commented": "2026-12-07",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
   "2": {
-   "score": 2.95,
+   "score": 2.94,
    "n": 14,
    "best": 14.57
   },
@@ -2508,8 +2523,8 @@
    "best": 8.29
   },
   "1": {
-   "score": 5.06,
-   "n": 14,
+   "score": 4.72,
+   "n": 15,
    "best": 61.71
   },
   "3": {
@@ -2523,8 +2538,8 @@
    "best": 2.0
   },
   "22": {
-   "score": 1.43,
-   "n": 5,
+   "score": 1.19,
+   "n": 6,
    "best": 2.86
   },
   "6": {
@@ -2553,7 +2568,7 @@
    "best": 1.57
   },
   "24": {
-   "score": 1.66,
+   "score": 1.65,
    "n": 12,
    "best": 3.43
   },
@@ -2608,13 +2623,13 @@
    "best": 4.43
   },
   "28": {
-   "score": 1.14,
+   "score": 1.19,
    "n": 3,
-   "best": 1.86
+   "best": 2.0
   },
   "16": {
-   "score": 2.38,
-   "n": 3,
+   "score": 1.79,
+   "n": 4,
    "best": 2.71
   },
   "30": {
@@ -2645,12 +2660,12 @@
  },
  "styles": {
   "تحذير": {
-   "score": 2.42,
-   "n": 86
+   "score": 2.36,
+   "n": 88
   },
   "سؤال": {
-   "score": 1.6,
-   "n": 49
+   "score": 1.57,
+   "n": 50
   },
   "رقم": {
    "score": 1.66,
@@ -2662,42 +2677,42 @@
   }
  },
  "plan": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "slots": [
    {
     "slot": 0,
-    "index": 0,
-    "post_id": 1,
-    "hook": "توقّف! أنت تخسر دون أن تدري",
+    "index": 6,
+    "post_id": 7,
+    "hook": "١٢ مرتجعًا من كل ١٠٠ طلب = كارثة",
     "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 21,
-    "post_id": 22,
-    "hook": "$29 in… how much actually stays?",
-    "template": "sunset",
+    "index": 23,
+    "post_id": 24,
+    "hook": "Every WhatsApp order logs itself",
+    "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 2,
-    "index": 15,
-    "post_id": 16,
-    "hook": "الدفع عند الاستلام يخفي فخًّا",
-    "template": "sunset",
+    "index": 10,
+    "post_id": 11,
+    "hook": "الخطأ الذي يقع فيه ٩٠٪ من البائعين",
+    "template": "midnight",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
  },
  "hooks": {
-  "في كل عملية بيع… دولار يضيع": 3.07,
+  "في كل عملية بيع… دولار يضيع": 3.06,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.57,
-  "توقّف! أنت تخسر دون أن تدري": 5.57,
+  "توقّف! أنت تخسر دون أن تدري": 5.14,
   "ثلاثة أشهر من الخسارة بسبب رقم واحد": 0.93,
   "تبيع عبر واتساب؟ هذه لك": 0.0,
-  "$29 in… how much actually stays?": 2.21,
+  "$29 in… how much actually stays?": 1.48,
   "خمس تكاليف تسرقك بصمت": 0.79,
   "400 units sold. Almost zero profit": 1.19,
   "المرتجعات تأكل ربع ربحك": 1.93,
@@ -2728,8 +2743,8 @@
   "أيّ تكلفة تلتهم ربحك؟": 2.0,
   "Returns eat 25% of your margin": 2.14,
   "الأغلى ليس دائمًا الأربح": 3.07,
-  "One winner. Three losers. Find out": 1.86,
-  "الدفع عند الاستلام يخفي فخًّا": 2.71,
+  "One winner. Three losers. Find out": 2.0,
+  "الدفع عند الاستلام يخفي فخًّا": 1.36,
   "3 minutes to find your real margin": 2.43,
   "$49 سعر البيع… والربح $6 فقط": 2.29,
   "سعرك خطأ… وهذا هو الدليل": 2.43,
@@ -2780,5 +2795,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-07T20:55:50.240197+00:00"
+ "updated": "2026-12-08T19:39:30.486028+00:00"
 }
