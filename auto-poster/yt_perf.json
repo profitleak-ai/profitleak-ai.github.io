@@ -2504,6 +2504,33 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "_u2NbHGSU1g",
+   "post_id": 7,
+   "hook": "١٢ مرتجعًا من كل ١٠٠ طلب = كارثة",
+   "template": "sunset",
+   "date": "2026-12-08",
+   "source": "auto",
+   "commented": "2026-12-08"
+  },
+  {
+   "video_id": "aUQWFeKXmFs",
+   "post_id": 24,
+   "hook": "Every WhatsApp order logs itself",
+   "template": "royal",
+   "date": "2026-12-08",
+   "source": "auto",
+   "commented": "2026-12-08"
+  },
+  {
+   "video_id": "CUozgT98AsY",
+   "post_id": 11,
+   "hook": "الخطأ الذي يقع فيه ٩٠٪ من البائعين",
+   "template": "midnight",
+   "date": "2026-12-08",
+   "source": "auto",
+   "commented": "2026-12-08"
   }
  ],
  "posts": {
