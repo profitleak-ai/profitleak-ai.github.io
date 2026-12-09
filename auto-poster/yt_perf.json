@@ -2512,7 +2512,12 @@
    "template": "sunset",
    "date": "2026-12-08",
    "source": "auto",
-   "commented": "2026-12-08"
+   "commented": "2026-12-08",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "aUQWFeKXmFs",
@@ -2521,7 +2526,12 @@
    "template": "royal",
    "date": "2026-12-08",
    "source": "auto",
-   "commented": "2026-12-08"
+   "commented": "2026-12-08",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "CUozgT98AsY",
@@ -2530,7 +2540,12 @@
    "template": "midnight",
    "date": "2026-12-08",
    "source": "auto",
-   "commented": "2026-12-08"
+   "commented": "2026-12-08",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
@@ -2580,8 +2595,8 @@
    "best": 4.57
   },
   "7": {
-   "score": 2.84,
-   "n": 7,
+   "score": 2.48,
+   "n": 8,
    "best": 8.57
   },
   "5": {
@@ -2595,8 +2610,8 @@
    "best": 1.57
   },
   "24": {
-   "score": 1.65,
-   "n": 12,
+   "score": 1.53,
+   "n": 13,
    "best": 3.43
   },
   "9": {
@@ -2610,8 +2625,8 @@
    "best": 1.86
   },
   "11": {
-   "score": 1.21,
-   "n": 4,
+   "score": 0.97,
+   "n": 5,
    "best": 3.14
   },
   "12": {
@@ -2687,16 +2702,16 @@
  },
  "styles": {
   "تحذير": {
-   "score": 2.36,
-   "n": 88
+   "score": 2.34,
+   "n": 89
   },
   "سؤال": {
    "score": 1.57,
    "n": 50
   },
   "رقم": {
-   "score": 1.66,
-   "n": 36
+   "score": 1.57,
+   "n": 38
   },
   "قصة": {
    "score": 1.52,
@@ -2704,30 +2719,30 @@
   }
  },
  "plan": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "slots": [
    {
     "slot": 0,
-    "index": 6,
-    "post_id": 7,
-    "hook": "١٢ مرتجعًا من كل ١٠٠ طلب = كارثة",
-    "template": "sunset",
+    "index": 1,
+    "post_id": 2,
+    "hook": "في كل عملية بيع… دولار يضيع",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 23,
-    "post_id": 24,
-    "hook": "Every WhatsApp order logs itself",
-    "template": "royal",
+    "index": 25,
+    "post_id": 26,
+    "hook": "Break-even in one second",
+    "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 2,
-    "index": 10,
-    "post_id": 11,
-    "hook": "الخطأ الذي يقع فيه ٩٠٪ من البائعين",
-    "template": "midnight",
+    "index": 11,
+    "post_id": 12,
+    "hook": "ثلاثة منتجات تخسرك دون أن تلاحظ",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
@@ -2748,16 +2763,16 @@
   "هل تعرف أين ذهب ربحك هذا الشهر؟": 1.57,
   "Your best-seller is lying to you": 0.0,
   "كم وحدة قبل أن تربح دولارًا واحدًا؟": 0.79,
-  "Every WhatsApp order logs itself": 1.86,
+  "Every WhatsApp order logs itself": 1.39,
   "الحساب الذي يخفيه عنك متجرك": 2.14,
   "$29 sale. $4 profit. Here's why": 1.36,
   "كل أسئلتك… في فيديو واحد": 2.0,
   "السرقة الصامتة لأرباحك": 0.0,
   "400 orders. Zero profit. True story": 1.14,
   "ثلاث دقائق قد تغيّر متجرك": 0.93,
-  "١٢ مرتجعًا من كل ١٠٠ طلب = كارثة": 3.54,
+  "١٢ مرتجعًا من كل ١٠٠ طلب = كارثة": 2.83,
   "One click. Clean report": 1.0,
-  "الخطأ الذي يقع فيه ٩٠٪ من البائعين": 2.43,
+  "الخطأ الذي يقع فيه ٩٠٪ من البائعين": 1.62,
   "٨٠٪ من البائعين يخسرون وهم يظنون أنهم يربحون": 2.43,
   "Selling on WhatsApp? Watch this": 1.75,
   "واحد رابح وثلاثة خاسرون… أيّهم؟": 0.0,
@@ -2822,5 +2837,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-08T19:39:30.486028+00:00"
+ "updated": "2026-12-09T22:39:22.189040+00:00"
 }
