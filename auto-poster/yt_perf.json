@@ -1645,11 +1645,11 @@
    "date": "2026-11-15",
    "source": "auto",
    "commented": "2026-11-15",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.0,
-   "score": 0.0
+   "vpd": 0.14,
+   "score": 1.57
   },
   {
    "video_id": "kRdoeTV-Ti0",
@@ -2387,11 +2387,11 @@
    "date": "2026-12-05",
    "source": "auto",
    "commented": "2026-12-05",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.0,
-   "score": 0.0
+   "vpd": 0.16,
+   "score": 1.75
   },
   {
    "video_id": "TryTqrcoztE",
@@ -2550,7 +2550,7 @@
  ],
  "posts": {
   "2": {
-   "score": 2.94,
+   "score": 3.06,
    "n": 14,
    "best": 14.57
   },
@@ -2620,7 +2620,7 @@
    "best": 4.43
   },
   "10": {
-   "score": 0.46,
+   "score": 0.86,
    "n": 4,
    "best": 1.86
   },
@@ -2702,7 +2702,7 @@
  },
  "styles": {
   "تحذير": {
-   "score": 2.35,
+   "score": 2.37,
    "n": 89
   },
   "سؤال": {
@@ -2710,7 +2710,7 @@
    "n": 50
   },
   "رقم": {
-   "score": 1.57,
+   "score": 1.61,
    "n": 38
   },
   "قصة": {
@@ -2719,22 +2719,22 @@
   }
  },
  "plan": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "slots": [
    {
     "slot": 0,
     "index": 0,
     "post_id": 1,
     "hook": "توقّف! أنت تخسر دون أن تدري",
-    "template": "midnight",
+    "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 25,
-    "post_id": 26,
-    "hook": "Break-even in one second",
-    "template": "royal",
+    "index": 23,
+    "post_id": 24,
+    "hook": "Selling on WhatsApp? Watch this",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
@@ -2742,13 +2742,13 @@
     "index": 11,
     "post_id": 12,
     "hook": "ثلاثة منتجات تخسرك دون أن تلاحظ",
-    "template": "midnight",
+    "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
  },
  "hooks": {
-  "في كل عملية بيع… دولار يضيع": 3.06,
+  "في كل عملية بيع… دولار يضيع": 3.21,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.57,
   "توقّف! أنت تخسر دون أن تدري": 5.14,
@@ -2829,7 +2829,7 @@
   "خفّض السعر $5… وشاهد ما يحدث": 0.0,
   "تبيع كل يوم ولا يبقى شيء؟ هذا السبب": 1.86,
   "خلاصة الأسبوع في ١٥ ثانية": 2.79,
-  "٣ دقائق… وستعرف الحقيقة": 0.0,
+  "٣ دقائق… وستعرف الحقيقة": 1.57,
   "One winner, three losers. Which?": 1.57,
   "PDF + Excel بضغطة": 1.71,
   "بائعي الدفع عند الاستلام… انتبهوا": 1.86,
@@ -2837,5 +2837,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-11T00:29:16.221378+00:00"
+ "updated": "2026-12-12T00:41:56.156429+00:00"
 }
