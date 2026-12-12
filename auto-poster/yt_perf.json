@@ -2390,8 +2390,8 @@
    "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.16,
-   "score": 1.75
+   "vpd": 0.14,
+   "score": 1.57
   },
   {
    "video_id": "TryTqrcoztE",
@@ -2550,7 +2550,7 @@
  ],
  "posts": {
   "2": {
-   "score": 3.06,
+   "score": 3.05,
    "n": 14,
    "best": 14.57
   },
@@ -2748,7 +2748,7 @@
   ]
  },
  "hooks": {
-  "في كل عملية بيع… دولار يضيع": 3.21,
+  "في كل عملية بيع… دولار يضيع": 3.19,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.57,
   "توقّف! أنت تخسر دون أن تدري": 5.14,
@@ -2837,5 +2837,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-12T00:41:56.156429+00:00"
+ "updated": "2026-12-12T23:16:02.894633+00:00"
 }
