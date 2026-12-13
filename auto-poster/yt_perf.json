@@ -2719,14 +2719,14 @@
   }
  },
  "plan": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slots": [
    {
     "slot": 0,
     "index": 0,
     "post_id": 1,
     "hook": "توقّف! أنت تخسر دون أن تدري",
-    "template": "royal",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
@@ -2734,7 +2734,7 @@
     "index": 23,
     "post_id": 24,
     "hook": "Selling on WhatsApp? Watch this",
-    "template": "emerald",
+    "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
@@ -2742,7 +2742,7 @@
     "index": 11,
     "post_id": 12,
     "hook": "ثلاثة منتجات تخسرك دون أن تلاحظ",
-    "template": "royal",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
@@ -2837,5 +2837,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-12T23:16:02.894633+00:00"
+ "updated": "2026-12-13T22:59:18.755276+00:00"
 }
