@@ -2554,7 +2554,12 @@
    "template": "royal",
    "date": "2026-12-16",
    "source": "auto",
-   "commented": "2026-12-16"
+   "commented": "2026-12-16",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "6CPFshSOLjE",
@@ -2563,7 +2568,12 @@
    "template": "emerald",
    "date": "2026-12-16",
    "source": "auto",
-   "commented": "2026-12-16"
+   "commented": "2026-12-16",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "qkJ0ySaDfnE",
@@ -2572,7 +2582,12 @@
    "template": "royal",
    "date": "2026-12-16",
    "source": "auto",
-   "commented": "2026-12-16"
+   "commented": "2026-12-16",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
@@ -2592,8 +2607,8 @@
    "best": 8.29
   },
   "1": {
-   "score": 4.72,
-   "n": 15,
+   "score": 4.43,
+   "n": 16,
    "best": 61.71
   },
   "3": {
@@ -2637,8 +2652,8 @@
    "best": 1.57
   },
   "24": {
-   "score": 1.65,
-   "n": 13,
+   "score": 1.53,
+   "n": 14,
    "best": 3.43
   },
   "9": {
@@ -2657,8 +2672,8 @@
    "best": 3.14
   },
   "12": {
-   "score": 1.43,
-   "n": 4,
+   "score": 1.14,
+   "n": 5,
    "best": 2.0
   },
   "13": {
@@ -2729,12 +2744,12 @@
  },
  "styles": {
   "تحذير": {
-   "score": 2.41,
-   "n": 89
+   "score": 2.35,
+   "n": 91
   },
   "سؤال": {
-   "score": 1.57,
-   "n": 50
+   "score": 1.54,
+   "n": 51
   },
   "رقم": {
    "score": 1.61,
@@ -2746,31 +2761,31 @@
   }
  },
  "plan": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "slots": [
    {
     "slot": 0,
-    "index": 0,
-    "post_id": 1,
-    "hook": "توقّف! أنت تخسر دون أن تدري",
+    "index": 16,
+    "post_id": 17,
+    "hook": "كيف تحدد سعرًا لا يخسر؟",
     "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 23,
-    "post_id": 24,
-    "hook": "Selling on WhatsApp? Watch this",
-    "template": "emerald",
+    "index": 25,
+    "post_id": 26,
+    "hook": "Break-even in one second",
+    "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 2,
-    "index": 11,
-    "post_id": 12,
-    "hook": "ثلاثة منتجات تخسرك دون أن تلاحظ",
-    "template": "royal",
-    "reason": "رابح — إعادة بخطّاف/قالب جديد"
+    "index": 17,
+    "post_id": 18,
+    "hook": "لا تزد ميزانية الإعلان قبل هذا",
+    "template": "sunset",
+    "reason": "استكشاف — لم يُقَس بعد"
    }
   ]
  },
@@ -2778,7 +2793,7 @@
   "في كل عملية بيع… دولار يضيع": 3.19,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.57,
-  "توقّف! أنت تخسر دون أن تدري": 5.14,
+  "توقّف! أنت تخسر دون أن تدري": 4.78,
   "ثلاثة أشهر من الخسارة بسبب رقم واحد": 0.93,
   "تبيع عبر واتساب؟ هذه لك": 0.0,
   "$29 in… how much actually stays?": 1.48,
@@ -2801,13 +2816,13 @@
   "One click. Clean report": 1.0,
   "الخطأ الذي يقع فيه ٩٠٪ من البائعين": 1.62,
   "٨٠٪ من البائعين يخسرون وهم يظنون أنهم يربحون": 2.43,
-  "Selling on WhatsApp? Watch this": 1.75,
+  "Selling on WhatsApp? Watch this": 1.4,
   "واحد رابح وثلاثة خاسرون… أيّهم؟": 0.0,
   "٤ أسئلة يسألها الجميع": 2.21,
   "Selling a lot ≠ earning a lot": 1.21,
   "تقرير احترافي بضغطة واحدة": 1.57,
   "40% of your costs vanish — where?": 2.43,
-  "ثلاثة منتجات تخسرك دون أن تلاحظ": 1.93,
+  "ثلاثة منتجات تخسرك دون أن تلاحظ": 1.29,
   "Break-even in one second": 2.71,
   "أيّ تكلفة تلتهم ربحك؟": 2.0,
   "Returns eat 25% of your margin": 2.14,
@@ -2864,5 +2879,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-16T18:11:26.346092+00:00"
+ "updated": "2026-12-17T14:30:39.059646+00:00"
 }
