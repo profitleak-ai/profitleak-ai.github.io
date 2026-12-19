@@ -203,11 +203,11 @@
    "date": "2026-10-15",
    "source": "auto",
    "commented": "2026-10-15",
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 1,
-   "vpd": 3.43,
-   "score": 4.86
+   "vpd": 3.57,
+   "score": 5.0
   },
   {
    "video_id": "IGsabVS5f80",
@@ -665,11 +665,11 @@
    "date": "2026-10-23",
    "source": "auto",
    "commented": "2026-10-23",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.0,
-   "score": 0.0
+   "vpd": 0.14,
+   "score": 1.57
   },
   {
    "video_id": "BJ66JdyrUrQ",
@@ -2429,11 +2429,11 @@
    "date": "2026-12-06",
    "source": "auto",
    "commented": "2026-12-06",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 0.0,
-   "score": 0.0
+   "vpd": 0.14,
+   "score": 1.57
   },
   {
    "video_id": "Lftk78SFmKk",
@@ -2628,8 +2628,8 @@
    "views": 1,
    "likes": 0,
    "comments": 1,
-   "vpd": 1.36,
-   "score": 14.96
+   "vpd": 0.59,
+   "score": 6.45
   },
   {
    "video_id": "tn8GseFCjmE",
@@ -2638,7 +2638,12 @@
    "template": "sunset",
    "date": "2026-12-18",
    "source": "auto",
-   "commented": "2026-12-18"
+   "commented": "2026-12-18",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "hIZYHbD0sNA",
@@ -2647,7 +2652,12 @@
    "template": "royal",
    "date": "2026-12-18",
    "source": "auto",
-   "commented": "2026-12-18"
+   "commented": "2026-12-18",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "XS1uVZUlV7g",
@@ -2656,19 +2666,24 @@
    "template": "royal",
    "date": "2026-12-18",
    "source": "auto",
-   "commented": "2026-12-18"
+   "commented": "2026-12-18",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
   "2": {
-   "score": 3.05,
-   "n": 14,
+   "score": 2.85,
+   "n": 15,
    "best": 14.57
   },
   "29": {
-   "score": 1.43,
-   "n": 9,
-   "best": 4.86
+   "score": 1.46,
+   "n": 10,
+   "best": 5.0
   },
   "21": {
    "score": 1.38,
@@ -2726,8 +2741,8 @@
    "best": 3.43
   },
   "9": {
-   "score": 2.0,
-   "n": 5,
+   "score": 1.67,
+   "n": 6,
    "best": 4.43
   },
   "10": {
@@ -2791,14 +2806,14 @@
    "best": 2.43
   },
   "17": {
-   "score": 2.79,
+   "score": 2.94,
    "n": 11,
    "best": 11.71
   },
   "18": {
-   "score": 3.74,
+   "score": 1.61,
    "n": 4,
-   "best": 14.96
+   "best": 6.45
   },
   "19": {
    "score": 2.32,
@@ -2813,16 +2828,16 @@
  },
  "styles": {
   "تحذير": {
-   "score": 2.47,
-   "n": 93
+   "score": 2.36,
+   "n": 95
   },
   "سؤال": {
    "score": 1.51,
    "n": 52
   },
   "رقم": {
-   "score": 1.61,
-   "n": 38
+   "score": 1.57,
+   "n": 39
   },
   "قصة": {
    "score": 1.52,
@@ -2830,36 +2845,36 @@
   }
  },
  "plan": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "slots": [
    {
     "slot": 0,
-    "index": 1,
-    "post_id": 2,
-    "hook": "في كل عملية بيع… دولار يضيع",
-    "template": "sunset",
+    "index": 19,
+    "post_id": 20,
+    "hook": "الربح الحقيقي في سطر واحد",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 28,
-    "post_id": 29,
-    "hook": "Your accountant will love this",
+    "index": 20,
+    "post_id": 21,
+    "hook": "Stop! Your best-seller may be losing money",
     "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 2,
-    "index": 8,
-    "post_id": 9,
-    "hook": "٤ أسئلة يسألها الجميع",
-    "template": "royal",
+    "index": 2,
+    "post_id": 3,
+    "hook": "كنت أربح $15 فاكتشفت أنها $3",
+    "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
  },
  "hooks": {
-  "في كل عملية بيع… دولار يضيع": 3.19,
+  "في كل عملية بيع… دولار يضيع": 2.95,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.57,
   "توقّف! أنت تخسر دون أن تدري": 4.78,
@@ -2887,7 +2902,7 @@
   "٨٠٪ من البائعين يخسرون وهم يظنون أنهم يربحون": 2.43,
   "Selling on WhatsApp? Watch this": 1.4,
   "واحد رابح وثلاثة خاسرون… أيّهم؟": 0.0,
-  "٤ أسئلة يسألها الجميع": 2.21,
+  "٤ أسئلة يسألها الجميع": 1.48,
   "Selling a lot ≠ earning a lot": 1.21,
   "تقرير احترافي بضغطة واحدة": 1.57,
   "40% of your costs vanish — where?": 2.43,
@@ -2930,8 +2945,8 @@
   "الإعلان أم المرتجعات؟ الجواب غير متوقع": 1.57,
   "أيّ منتجاتك يخسر؟ لا تعرف؟": 1.86,
   "Returns: the 25% you forgot": 0.0,
-  "لا تزد ميزانية الإعلان قبل هذا": 7.48,
-  "السعر الأدنى الآمن… احسبه الآن": 3.07,
+  "لا تزد ميزانية الإعلان قبل هذا": 3.23,
+  "السعر الأدنى الآمن… احسبه الآن": 3.33,
   "تبيع كثيرًا… ولا يبقى شيء؟": 2.29,
   "كنت أربح $15 فاكتشفت أنها $3": 1.86,
   "The silent 40% leak": 0.0,
@@ -2948,5 +2963,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-18T14:11:48.050520+00:00"
+ "updated": "2026-12-19T13:27:57.809031+00:00"
 }
