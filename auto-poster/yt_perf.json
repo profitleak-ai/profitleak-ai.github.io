@@ -2714,6 +2714,24 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "eV560X-GM2A",
+   "post_id": 1,
+   "hook": "توقّف! أنت تخسر دون أن تدري",
+   "template": "emerald",
+   "date": "2026-12-20",
+   "source": "auto",
+   "commented": "2026-12-20"
+  },
+  {
+   "video_id": "1boZj06du2U",
+   "post_id": 24,
+   "hook": "Every WhatsApp order logs itself",
+   "template": "sunset",
+   "date": "2026-12-20",
+   "source": "auto",
+   "commented": "2026-12-20"
   }
  ],
  "posts": {
