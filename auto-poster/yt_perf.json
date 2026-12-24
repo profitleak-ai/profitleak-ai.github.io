@@ -2882,6 +2882,24 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "e89nV9CwNJM",
+   "post_id": 1,
+   "hook": "توقّف! أنت تخسر دون أن تدري",
+   "template": "sunset",
+   "date": "2026-12-24",
+   "source": "auto",
+   "commented": "2026-12-24"
+  },
+  {
+   "video_id": "c75e6919o4s",
+   "post_id": 24,
+   "hook": "COD on WhatsApp? Automate it",
+   "template": "midnight",
+   "date": "2026-12-24",
+   "source": "auto",
+   "commented": "2026-12-24"
   }
  ],
  "posts": {
