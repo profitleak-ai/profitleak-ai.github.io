@@ -2924,6 +2924,24 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "3YzdCa9PuNU",
+   "post_id": 17,
+   "hook": "السعر الأدنى الآمن… احسبه الآن",
+   "template": "sunset",
+   "date": "2026-12-25",
+   "source": "auto",
+   "commented": "2026-12-25"
+  },
+  {
+   "video_id": "D0ZVCWdz7O4",
+   "post_id": 21,
+   "hook": "Stop! Your best-seller may be losing money",
+   "template": "midnight",
+   "date": "2026-12-25",
+   "source": "auto",
+   "commented": "2026-12-25"
   }
  ],
  "posts": {
