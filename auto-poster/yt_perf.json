@@ -2974,7 +2974,12 @@
    "template": "royal",
    "date": "2026-12-26",
    "source": "auto",
-   "commented": "2026-12-26"
+   "commented": "2026-12-26",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "B4Rzbg69HJA",
@@ -2983,7 +2988,12 @@
    "template": "sunset",
    "date": "2026-12-26",
    "source": "auto",
-   "commented": "2026-12-26"
+   "commented": "2026-12-26",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "lvSZVFGkFX0",
@@ -2992,18 +3002,23 @@
    "template": "midnight",
    "date": "2026-12-26",
    "source": "auto",
-   "commented": "2026-12-26"
+   "commented": "2026-12-26",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
   "2": {
-   "score": 2.67,
-   "n": 16,
+   "score": 2.51,
+   "n": 17,
    "best": 14.57
   },
   "29": {
-   "score": 1.32,
-   "n": 11,
+   "score": 1.21,
+   "n": 12,
    "best": 5.0
   },
   "21": {
@@ -3107,8 +3122,8 @@
    "best": 2.14
   },
   "15": {
-   "score": 2.52,
-   "n": 6,
+   "score": 2.16,
+   "n": 7,
    "best": 4.43
   },
   "28": {
@@ -3149,8 +3164,8 @@
  },
  "styles": {
   "تحذير": {
-   "score": 2.05,
-   "n": 107
+   "score": 1.99,
+   "n": 110
   },
   "سؤال": {
    "score": 1.38,
@@ -3166,36 +3181,36 @@
   }
  },
  "plan": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slots": [
    {
     "slot": 0,
-    "index": 1,
-    "post_id": 2,
-    "hook": "في كل عملية بيع… دولار يضيع",
-    "template": "royal",
-    "reason": "رابح — إعادة بخطّاف/قالب جديد"
-   },
-   {
-    "slot": 1,
-    "index": 28,
-    "post_id": 29,
-    "hook": "Your accountant will love this",
+    "index": 19,
+    "post_id": 20,
+    "hook": "خلاصة الأسبوع في ١٥ ثانية",
     "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
-    "slot": 2,
-    "index": 14,
-    "post_id": 15,
-    "hook": "الأغلى ليس دائمًا الأربح",
+    "slot": 1,
+    "index": 29,
+    "post_id": 30,
+    "hook": "What's your REAL margin?",
     "template": "midnight",
+    "reason": "رابح — إعادة بخطّاف/قالب جديد"
+   },
+   {
+    "slot": 2,
+    "index": 5,
+    "post_id": 6,
+    "hook": "٥ مصاريف لا تراها… وتدفعها",
+    "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
  },
  "hooks": {
-  "في كل عملية بيع… دولار يضيع": 2.73,
+  "في كل عملية بيع… دولار يضيع": 2.55,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.29,
   "توقّف! أنت تخسر دون أن تدري": 4.18,
@@ -3206,7 +3221,7 @@
   "400 units sold. Almost zero profit": 1.19,
   "المرتجعات تأكل ربع ربحك": 2.71,
   "رقم واحد يأكل أرباحك بصمت": 0.0,
-  "Your accountant will love this": 1.45,
+  "Your accountant will love this": 1.27,
   "هل تعرف أين ذهب ربحك هذا الشهر؟": 1.57,
   "Your best-seller is lying to you": 0.0,
   "كم وحدة قبل أن تربح دولارًا واحدًا؟": 0.52,
@@ -3231,7 +3246,7 @@
   "Break-even in one second": 1.36,
   "أيّ تكلفة تلتهم ربحك؟": 2.0,
   "Returns eat 25% of your margin": 2.14,
-  "الأغلى ليس دائمًا الأربح": 3.07,
+  "الأغلى ليس دائمًا الأربح": 2.05,
   "One winner. Three losers. Find out": 2.0,
   "الدفع عند الاستلام يخفي فخًّا": 1.36,
   "3 minutes to find your real margin": 2.43,
@@ -3284,5 +3299,5 @@
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0
  },
- "updated": "2026-12-26T14:21:19.704317+00:00"
+ "updated": "2026-12-27T14:43:30.949235+00:00"
 }
