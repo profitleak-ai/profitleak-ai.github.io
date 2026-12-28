@@ -3050,6 +3050,33 @@
    "comments": 1,
    "vpd": 0.0,
    "score": 0.0
+  },
+  {
+   "video_id": "uIX5kK3tlxY",
+   "post_id": 1,
+   "hook": "توقّف! أنت تخسر دون أن تدري",
+   "template": "midnight",
+   "date": "2026-12-28",
+   "source": "auto",
+   "commented": "2026-12-28"
+  },
+  {
+   "video_id": "lZsuS03DydA",
+   "post_id": 24,
+   "hook": "Every WhatsApp order logs itself",
+   "template": "royal",
+   "date": "2026-12-28",
+   "source": "auto",
+   "commented": "2026-12-28"
+  },
+  {
+   "video_id": "s2Ga5l2ir5k",
+   "post_id": 13,
+   "hook": "PDF + Excel بضغطة",
+   "template": "emerald",
+   "date": "2026-12-28",
+   "source": "auto",
+   "commented": "2026-12-28"
   }
  ],
  "posts": {
