@@ -3016,7 +3016,12 @@
    "template": "sunset",
    "date": "2026-12-27",
    "source": "auto",
-   "commented": "2026-12-27"
+   "commented": "2026-12-27",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "iBtlfX6i_JU",
@@ -3025,7 +3030,12 @@
    "template": "midnight",
    "date": "2026-12-27",
    "source": "auto",
-   "commented": "2026-12-27"
+   "commented": "2026-12-27",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "z4ZHcBdk5e8",
@@ -3034,7 +3044,12 @@
    "template": "sunset",
    "date": "2026-12-27",
    "source": "auto",
-   "commented": "2026-12-27"
+   "commented": "2026-12-27",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
@@ -3074,8 +3089,8 @@
    "best": 2.86
   },
   "6": {
-   "score": 0.66,
-   "n": 5,
+   "score": 0.55,
+   "n": 6,
    "best": 1.71
   },
   "23": {
@@ -3164,8 +3179,8 @@
    "best": 2.71
   },
   "30": {
-   "score": 1.21,
-   "n": 2,
+   "score": 0.81,
+   "n": 3,
    "best": 2.43
   },
   "17": {
@@ -3184,8 +3199,8 @@
    "best": 4.57
   },
   "20": {
-   "score": 2.43,
-   "n": 7,
+   "score": 2.12,
+   "n": 8,
    "best": 6.86
   }
  },
@@ -3195,12 +3210,12 @@
    "n": 110
   },
   "سؤال": {
-   "score": 1.38,
-   "n": 57
+   "score": 1.35,
+   "n": 58
   },
   "رقم": {
-   "score": 1.46,
-   "n": 42
+   "score": 1.39,
+   "n": 44
   },
   "قصة": {
    "score": 1.14,
@@ -3208,30 +3223,30 @@
   }
  },
  "plan": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slots": [
    {
     "slot": 0,
-    "index": 19,
-    "post_id": 20,
-    "hook": "خلاصة الأسبوع في ١٥ ثانية",
-    "template": "sunset",
-    "reason": "رابح — إعادة بخطّاف/قالب جديد"
-   },
-   {
-    "slot": 1,
-    "index": 29,
-    "post_id": 30,
-    "hook": "What's your REAL margin?",
+    "index": 0,
+    "post_id": 1,
+    "hook": "توقّف! أنت تخسر دون أن تدري",
     "template": "midnight",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
+    "slot": 1,
+    "index": 23,
+    "post_id": 24,
+    "hook": "Every WhatsApp order logs itself",
+    "template": "royal",
+    "reason": "رابح — إعادة بخطّاف/قالب جديد"
+   },
+   {
     "slot": 2,
-    "index": 5,
-    "post_id": 6,
-    "hook": "٥ مصاريف لا تراها… وتدفعها",
-    "template": "sunset",
+    "index": 12,
+    "post_id": 13,
+    "hook": "PDF + Excel بضغطة",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
@@ -3298,7 +3313,7 @@
   "When do you actually start earning?": 0.0,
   "جرّب هذا قبل أن تنفق دولارًا آخر": 0.0,
   "I was busy, not profitable": 1.14,
-  "٥ مصاريف لا تراها… وتدفعها": 0.86,
+  "٥ مصاريف لا تراها… وتدفعها": 0.57,
   "شريكك يطلب تقريرًا؟ ثانية واحدة": 0.86,
   "ما الذي يأكل ربحك أكثر؟": 2.24,
   "3 minutes. Real margin. No signup": 0.0,
@@ -3317,14 +3332,15 @@
   "أين تذهب ٤٠٪ من أرباحك؟": 0.0,
   "خفّض السعر $5… وشاهد ما يحدث": 0.0,
   "تبيع كل يوم ولا يبقى شيء؟ هذا السبب": 1.86,
-  "خلاصة الأسبوع في ١٥ ثانية": 2.79,
+  "خلاصة الأسبوع في ١٥ ثانية": 2.23,
   "٣ دقائق… وستعرف الحقيقة": 0.79,
   "One winner, three losers. Which?": 1.57,
   "PDF + Excel بضغطة": 1.71,
   "بائعي الدفع عند الاستلام… انتبهوا": 1.86,
   "فرق $20 في كل بيعة… بسبب نسيان واحد": 0.0,
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
-  "Which product is losing you money?": 0.0
+  "Which product is losing you money?": 0.0,
+  "What's your REAL margin?": 0.0
  },
- "updated": "2026-12-27T14:43:30.949235+00:00"
+ "updated": "2026-12-28T18:00:07.522654+00:00"
 }
