@@ -3058,7 +3058,12 @@
    "template": "midnight",
    "date": "2026-12-28",
    "source": "auto",
-   "commented": "2026-12-28"
+   "commented": "2026-12-28",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "lZsuS03DydA",
@@ -3067,7 +3072,12 @@
    "template": "royal",
    "date": "2026-12-28",
    "source": "auto",
-   "commented": "2026-12-28"
+   "commented": "2026-12-28",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "s2Ga5l2ir5k",
@@ -3076,7 +3086,12 @@
    "template": "emerald",
    "date": "2026-12-28",
    "source": "auto",
-   "commented": "2026-12-28"
+   "commented": "2026-12-28",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
@@ -3096,8 +3111,8 @@
    "best": 8.29
   },
   "1": {
-   "score": 3.94,
-   "n": 18,
+   "score": 3.73,
+   "n": 19,
    "best": 61.71
   },
   "3": {
@@ -3141,8 +3156,8 @@
    "best": 1.57
   },
   "24": {
-   "score": 1.34,
-   "n": 16,
+   "score": 1.26,
+   "n": 17,
    "best": 3.43
   },
   "9": {
@@ -3166,8 +3181,8 @@
    "best": 2.0
   },
   "13": {
-   "score": 1.25,
-   "n": 4,
+   "score": 1.0,
+   "n": 5,
    "best": 1.71
   },
   "25": {
@@ -3233,8 +3248,8 @@
  },
  "styles": {
   "تحذير": {
-   "score": 1.99,
-   "n": 110
+   "score": 1.94,
+   "n": 113
   },
   "سؤال": {
    "score": 1.35,
@@ -3250,29 +3265,29 @@
   }
  },
  "plan": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slots": [
    {
     "slot": 0,
-    "index": 0,
-    "post_id": 1,
-    "hook": "توقّف! أنت تخسر دون أن تدري",
+    "index": 16,
+    "post_id": 17,
+    "hook": "السعر الأدنى الآمن… احسبه الآن",
     "template": "midnight",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 23,
-    "post_id": 24,
-    "hook": "Every WhatsApp order logs itself",
-    "template": "royal",
+    "index": 21,
+    "post_id": 22,
+    "hook": "$29 in… how much actually stays?",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 2,
-    "index": 12,
-    "post_id": 13,
-    "hook": "PDF + Excel بضغطة",
+    "index": 15,
+    "post_id": 16,
+    "hook": "٢٠٪ مرتجعات = ربحك يتبخر",
     "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
@@ -3282,7 +3297,7 @@
   "في كل عملية بيع… دولار يضيع": 2.55,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.29,
-  "توقّف! أنت تخسر دون أن تدري": 4.18,
+  "توقّف! أنت تخسر دون أن تدري": 3.93,
   "ثلاثة أشهر من الخسارة بسبب رقم واحد": 0.93,
   "تبيع عبر واتساب؟ هذه لك": 0.0,
   "$29 in… how much actually stays?": 1.48,
@@ -3294,7 +3309,7 @@
   "هل تعرف أين ذهب ربحك هذا الشهر؟": 1.57,
   "Your best-seller is lying to you": 0.0,
   "كم وحدة قبل أن تربح دولارًا واحدًا؟": 0.52,
-  "Every WhatsApp order logs itself": 1.43,
+  "Every WhatsApp order logs itself": 1.19,
   "الحساب الذي يخفيه عنك متجرك": 2.14,
   "$29 sale. $4 profit. Here's why": 1.36,
   "كل أسئلتك… في فيديو واحد": 2.0,
@@ -3362,12 +3377,12 @@
   "خلاصة الأسبوع في ١٥ ثانية": 2.23,
   "٣ دقائق… وستعرف الحقيقة": 0.79,
   "One winner, three losers. Which?": 1.57,
-  "PDF + Excel بضغطة": 1.71,
+  "PDF + Excel بضغطة": 0.86,
   "بائعي الدفع عند الاستلام… انتبهوا": 1.86,
   "فرق $20 في كل بيعة… بسبب نسيان واحد": 0.0,
   "زيادة الميزانية قد تضاعف خسارتك": 0.0,
   "Which product is losing you money?": 0.0,
   "What's your REAL margin?": 0.0
  },
- "updated": "2026-12-28T18:00:07.522654+00:00"
+ "updated": "2026-12-29T15:53:48.641648+00:00"
 }
