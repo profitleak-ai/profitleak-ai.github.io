@@ -3142,7 +3142,12 @@
    "template": "emerald",
    "date": "2026-12-30",
    "source": "auto",
-   "commented": "2026-12-30"
+   "commented": "2026-12-30",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "5GOHdOkb9t8",
@@ -3151,7 +3156,12 @@
    "template": "midnight",
    "date": "2026-12-30",
    "source": "auto",
-   "commented": "2026-12-30"
+   "commented": "2026-12-30",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "w6PYqlBhNoE",
@@ -3160,18 +3170,23 @@
    "template": "sunset",
    "date": "2026-12-30",
    "source": "auto",
-   "commented": "2026-12-30"
+   "commented": "2026-12-30",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
   "2": {
-   "score": 2.51,
-   "n": 17,
+   "score": 2.37,
+   "n": 18,
    "best": 14.57
   },
   "29": {
-   "score": 1.27,
-   "n": 12,
+   "score": 1.18,
+   "n": 13,
    "best": 5.71
   },
   "21": {
@@ -3240,8 +3255,8 @@
    "best": 1.86
   },
   "11": {
-   "score": 0.97,
-   "n": 5,
+   "score": 0.81,
+   "n": 6,
    "best": 3.14
   },
   "12": {
@@ -3317,16 +3332,16 @@
  },
  "styles": {
   "تحذير": {
-   "score": 1.93,
-   "n": 114
+   "score": 1.9,
+   "n": 116
   },
   "سؤال": {
    "score": 1.33,
    "n": 59
   },
   "رقم": {
-   "score": 1.36,
-   "n": 45
+   "score": 1.33,
+   "n": 46
   },
   "قصة": {
    "score": 1.14,
@@ -3334,36 +3349,36 @@
   }
  },
  "plan": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slots": [
    {
     "slot": 0,
-    "index": 1,
-    "post_id": 2,
-    "hook": "في كل عملية بيع… دولار يضيع",
-    "template": "emerald",
-    "reason": "رابح — إعادة بخطّاف/قالب جديد"
-   },
-   {
-    "slot": 1,
-    "index": 28,
-    "post_id": 29,
-    "hook": "Your accountant will love this",
+    "index": 6,
+    "post_id": 7,
+    "hook": "المرتجعات تأكل ربع ربحك",
     "template": "midnight",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
-    "slot": 2,
-    "index": 10,
-    "post_id": 11,
-    "hook": "الخطأ الذي يقع فيه ٩٠٪ من البائعين",
+    "slot": 1,
+    "index": 27,
+    "post_id": 28,
+    "hook": "One winner. Three losers. Find out",
     "template": "sunset",
+    "reason": "رابح — إعادة بخطّاف/قالب جديد"
+   },
+   {
+    "slot": 2,
+    "index": 11,
+    "post_id": 12,
+    "hook": "أيّ منتجاتك يخسر؟ لا تعرف؟",
+    "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
  },
  "hooks": {
-  "في كل عملية بيع… دولار يضيع": 2.55,
+  "في كل عملية بيع… دولار يضيع": 2.39,
   "A clean report in one click": 1.21,
   "Stop! Your best-seller may be losing money": 1.29,
   "توقّف! أنت تخسر دون أن تدري": 3.93,
@@ -3374,7 +3389,7 @@
   "400 units sold. Almost zero profit": 1.19,
   "المرتجعات تأكل ربع ربحك": 2.71,
   "رقم واحد يأكل أرباحك بصمت": 0.0,
-  "Your accountant will love this": 1.36,
+  "Your accountant will love this": 1.21,
   "هل تعرف أين ذهب ربحك هذا الشهر؟": 1.57,
   "Your best-seller is lying to you": 0.0,
   "كم وحدة قبل أن تربح دولارًا واحدًا؟": 0.52,
@@ -3387,7 +3402,7 @@
   "ثلاث دقائق قد تغيّر متجرك": 0.93,
   "١٢ مرتجعًا من كل ١٠٠ طلب = كارثة": 2.36,
   "One click. Clean report": 1.0,
-  "الخطأ الذي يقع فيه ٩٠٪ من البائعين": 1.62,
+  "الخطأ الذي يقع فيه ٩٠٪ من البائعين": 1.21,
   "٨٠٪ من البائعين يخسرون وهم يظنون أنهم يربحون": 2.43,
   "Selling on WhatsApp? Watch this": 1.4,
   "واحد رابح وثلاثة خاسرون… أيّهم؟": 0.0,
@@ -3453,5 +3468,5 @@
   "Which product is losing you money?": 0.0,
   "What's your REAL margin?": 0.0
  },
- "updated": "2026-12-30T15:24:21.182213+00:00"
+ "updated": "2026-12-31T15:34:02.119243+00:00"
 }
