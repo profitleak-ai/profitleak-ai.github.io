@@ -3184,7 +3184,12 @@
    "template": "midnight",
    "date": "2026-12-31",
    "source": "auto",
-   "commented": "2026-12-31"
+   "commented": "2026-12-31",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "Zcx5iYHuZ68",
@@ -3193,7 +3198,12 @@
    "template": "sunset",
    "date": "2026-12-31",
    "source": "auto",
-   "commented": "2026-12-31"
+   "commented": "2026-12-31",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   },
   {
    "video_id": "4hiaQ5z66RY",
@@ -3202,7 +3212,12 @@
    "template": "royal",
    "date": "2026-12-31",
    "source": "auto",
-   "commented": "2026-12-31"
+   "commented": "2026-12-31",
+   "views": 0,
+   "likes": 0,
+   "comments": 1,
+   "vpd": 0.0,
+   "score": 0.0
   }
  ],
  "posts": {
@@ -3252,8 +3267,8 @@
    "best": 4.57
   },
   "7": {
-   "score": 2.38,
-   "n": 9,
+   "score": 2.14,
+   "n": 10,
    "best": 8.57
   },
   "5": {
@@ -3287,8 +3302,8 @@
    "best": 3.14
   },
   "12": {
-   "score": 1.14,
-   "n": 5,
+   "score": 0.95,
+   "n": 6,
    "best": 2.0
   },
   "13": {
@@ -3322,8 +3337,8 @@
    "best": 4.43
   },
   "28": {
-   "score": 1.19,
-   "n": 3,
+   "score": 0.89,
+   "n": 4,
    "best": 2.0
   },
   "16": {
@@ -3359,12 +3374,12 @@
  },
  "styles": {
   "تحذير": {
-   "score": 1.9,
-   "n": 116
+   "score": 1.86,
+   "n": 118
   },
   "سؤال": {
-   "score": 1.33,
-   "n": 59
+   "score": 1.31,
+   "n": 60
   },
   "رقم": {
    "score": 1.33,
@@ -3376,30 +3391,30 @@
   }
  },
  "plan": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slots": [
    {
     "slot": 0,
-    "index": 6,
-    "post_id": 7,
-    "hook": "المرتجعات تأكل ربع ربحك",
-    "template": "midnight",
+    "index": 0,
+    "post_id": 1,
+    "hook": "توقّف! أنت تخسر دون أن تدري",
+    "template": "royal",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 1,
-    "index": 27,
-    "post_id": 28,
-    "hook": "One winner. Three losers. Find out",
-    "template": "sunset",
+    "index": 23,
+    "post_id": 24,
+    "hook": "Selling on WhatsApp? Watch this",
+    "template": "emerald",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    },
    {
     "slot": 2,
-    "index": 11,
-    "post_id": 12,
-    "hook": "أيّ منتجاتك يخسر؟ لا تعرف؟",
-    "template": "royal",
+    "index": 17,
+    "post_id": 18,
+    "hook": "لا تزد ميزانية الإعلان قبل هذا",
+    "template": "sunset",
     "reason": "رابح — إعادة بخطّاف/قالب جديد"
    }
   ]
@@ -3414,7 +3429,7 @@
   "$29 in… how much actually stays?": 1.11,
   "خمس تكاليف تسرقك بصمت": 0.79,
   "400 units sold. Almost zero profit": 1.19,
-  "المرتجعات تأكل ربع ربحك": 2.71,
+  "المرتجعات تأكل ربع ربحك": 1.81,
   "رقم واحد يأكل أرباحك بصمت": 0.0,
   "Your accountant will love this": 1.21,
   "هل تعرف أين ذهب ربحك هذا الشهر؟": 1.57,
@@ -3442,7 +3457,7 @@
   "أيّ تكلفة تلتهم ربحك؟": 2.0,
   "Returns eat 25% of your margin": 2.14,
   "الأغلى ليس دائمًا الأربح": 2.05,
-  "One winner. Three losers. Find out": 2.0,
+  "One winner. Three losers. Find out": 1.0,
   "الدفع عند الاستلام يخفي فخًّا": 1.36,
   "3 minutes to find your real margin": 2.43,
   "$49 سعر البيع… والربح $6 فقط": 2.29,
@@ -3474,7 +3489,7 @@
   "كيف تحدد سعرًا لا يخسر؟": 2.46,
   "تحسب الإعلان وتنسى التوصيل؟": 0.0,
   "الإعلان أم المرتجعات؟ الجواب غير متوقع": 1.57,
-  "أيّ منتجاتك يخسر؟ لا تعرف؟": 1.86,
+  "أيّ منتجاتك يخسر؟ لا تعرف؟": 0.93,
   "Returns: the 25% you forgot": 0.0,
   "لا تزد ميزانية الإعلان قبل هذا": 0.79,
   "السعر الأدنى الآمن… احسبه الآن": 2.22,
@@ -3495,5 +3510,5 @@
   "Which product is losing you money?": 0.0,
   "What's your REAL margin?": 0.0
  },
- "updated": "2026-12-31T15:34:02.119243+00:00"
+ "updated": "2027-01-01T15:57:15.922817+00:00"
 }
